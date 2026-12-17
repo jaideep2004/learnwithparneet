@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="megaBody" x1="16" y1="20" x2="46" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2b28b"/>
+      <stop offset="55%" stop-color="#d27b4d"/>
+      <stop offset="100%" stop-color="#a85328"/>
+    </linearGradient>
+    <linearGradient id="megaRim" x1="42" y1="14" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbe1cc"/>
+      <stop offset="100%" stop-color="#d98b5f"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-14 32 32)">
+    <!-- Handle -->
+    <path d="M25 36.5 21 50a2.5 2.5 0 0 1-4.8-.6l3.2-13.2" fill="#b45c30"/>
+    <!-- Body -->
+    <path d="M14 26h11l19-11v34L25 38H14a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4Z" fill="url(#megaBody)"/>
+    <!-- Top specular highlight -->
+    <path d="M14 27.8h11.2L41 19" stroke="#ffe7d3" stroke-width="1.8" stroke-linecap="round" opacity="0.72"/>
+    <!-- Bell rim -->
+    <rect x="42" y="14" width="5" height="36" rx="2.5" fill="url(#megaRim)"/>
+    <!-- Sound rays -->
+    <path d="M51.5 23l5.5-4M53 32h7M51.5 41l5.5 4" stroke="#f7d6bc" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

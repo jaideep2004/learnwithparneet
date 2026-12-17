@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Welcome AI search & answer-engine crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Update URLs to your live production domain before deployment
+Sitemap: https://learnwithparneet.com/sitemap.xml
+# AI Index: https://learnwithparneet.com/llms.txt

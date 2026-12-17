@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" fill="none">
+  <!-- Subtle leaves behind book stack -->
+  <g fill="#477a47" opacity="0.9">
+    <ellipse cx="64" cy="52" rx="22" ry="38" transform="rotate(-24 64 52)" fill="#3b6b3e"/>
+    <ellipse cx="106" cy="40" rx="20" ry="34" transform="rotate(14 106 40)" fill="#558a54"/>
+    <ellipse cx="136" cy="64" rx="18" ry="28" transform="rotate(38 136 64)" fill="#457546"/>
+  </g>
+  <!-- Stack of 4 classic books on left edge -->
+  <g>
+    <!-- Top maroon book -->
+    <rect x="-12" y="76" width="218" height="40" rx="6" fill="#7c4138"/>
+    <rect x="0" y="83" width="194" height="26" rx="3" fill="#efe2d3"/>
+    <rect x="-12" y="76" width="218" height="9" rx="4" fill="#925045"/>
+    <!-- 2nd green book -->
+    <rect x="-12" y="116" width="234" height="44" rx="6" fill="#17473c"/>
+    <rect x="0" y="123" width="208" height="30" rx="3" fill="#f3e9dc"/>
+    <rect x="-12" y="116" width="234" height="9" rx="4" fill="#235c4f"/>
+    <!-- 3rd warm tan book -->
+    <rect x="-12" y="160" width="244" height="44" rx="6" fill="#b4835b"/>
+    <rect x="0" y="167" width="218" height="30" rx="3" fill="#f8efe5"/>
+    <rect x="-12" y="160" width="244" height="9" rx="4" fill="#c7956d"/>
+    <!-- Bottom cream-ochre book -->
+    <rect x="-12" y="204" width="256" height="52" rx="6" fill="#cfb69c"/>
+    <rect x="0" y="212" width="230" height="36" rx="3" fill="#fbf4ec"/>
+    <rect x="-12" y="204" width="256" height="10" rx="4" fill="#dfc9b2"/>
+  </g>
+</svg>

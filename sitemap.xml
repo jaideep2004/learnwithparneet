@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Update base domain URLs before deploying to production -->
+  <url>
+    <loc>https://learnwithparneet.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learnwithparneet.com/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://learnwithparneet.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learnwithparneet.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learnwithparneet.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://learnwithparneet.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learnwithparneet.com/about.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learnwithparneet.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://learnwithparneet.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learnwithparneet.com/contact.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/disclaimer.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://learnwithparneet.com/sitemap.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
