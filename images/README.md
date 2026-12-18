@@ -19,6 +19,6 @@ All original assets supplied in the project root are preserved untouched; trimme
 - `icon-teacher.svg`, `icon-qualification.svg` — About Us metadata badges
 - `icon-attention.svg`, `icon-concept.svg`, `icon-practice.svg`, `icon-support.svg`, `icon-online-offline.svg` — Why Choose feature medallions
 - `icon-megaphone.svg` — Admissions Open! megaphone icon
-- `teacher-placeholder.svg` — About page teacher photograph placeholder
+- `teacher-mentoring-600.webp`, `teacher-mentoring-1000.webp`, `teacher-mentoring.jpg` — About page Teacher Profile photo (`abc.png`)
 - `approach-attention.svg`, `approach-concepts.svg`, `approach-practice.svg`, `approach-doubt.svg` — About page Teaching Approach icons
 - `stage-cap.svg`, `stage-book.svg` — About page Learning for Every Stage icons

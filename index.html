@@ -59,7 +59,7 @@
         "name": "Learn with Parneet",
         "alternateName": "Learn with Parneet Tuition Platform",
         "slogan": "Learn Today, Lead Tomorrow!",
-        "description": "Tuition and educational platform led by Parneet Kaur (B.Com) based in Patiala, Punjab offering offline and live online classes nationally across India and internationally worldwide for Classes 1st to 10th (All Subjects) and Classes 11th & 12th (Commerce).",
+        "description": "Tuition and educational platform led by Parneet Kaur (B.Com) with 4 years of teaching experience, based in Patiala, Punjab offering offline and live online classes nationally across India and internationally worldwide for Classes 1st to 10th (All Subjects), Classes 11th & 12th (Commerce), and Spoken English.",
         "url": "https://learnwithparneet.com/",
         "logo": "https://learnwithparneet.com/images/logo-lockup.png",
         "image": "https://learnwithparneet.com/images/hero-sec.jpg",
@@ -72,6 +72,7 @@
           "Accountancy",
           "Business Studies",
           "Economics",
+          "Spoken English",
           "Concept-based Learning",
           "Online Worldwide Tutoring"
         ],
@@ -123,6 +124,11 @@
               "@type": "Course",
               "name": "Classes 11th & 12th – Commerce",
               "description": "Comprehensive Commerce coaching with concept clarity, exam practice, and individual doubt resolution."
+            },
+            {
+              "@type": "Course",
+              "name": "Spoken English Classes",
+              "description": "Basic to advanced Spoken English training covering conversation skills, grammar, vocabulary, pronunciation, fluency, and everyday communication confidence online and offline."
             },
             {
               "@type": "Course",
@@ -313,13 +319,19 @@
             <svg class="hero-tagline-arc" viewBox="0 0 380 18" fill="none" aria-hidden="true">
               <defs>
                 <linearGradient id="taglineArcGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#c97b49" stop-opacity="0"/>
+                  <stop offset="0%" stop-color="#c97b49" stop-opacity="0.1"/>
                   <stop offset="28%" stop-color="#c97b49" stop-opacity="0.72"/>
-                  <stop offset="70%" stop-color="#d7956a" stop-opacity="0.55"/>
-                  <stop offset="100%" stop-color="#c97b49" stop-opacity="0"/>
+                  <stop offset="70%" stop-color="#d7956a" stop-opacity="0.58"/>
+                  <stop offset="100%" stop-color="#c97b49" stop-opacity="0.1"/>
+                </linearGradient>
+                <linearGradient id="taglineArcGlowGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f2b285"/>
+                  <stop offset="50%" stop-color="#ffe5cc"/>
+                  <stop offset="100%" stop-color="#d8824c"/>
                 </linearGradient>
               </defs>
               <path d="M8 14C96 4 238 2 372 11" stroke="url(#taglineArcGrad)" stroke-width="2" stroke-linecap="round"/>
+              <path class="tagline-arc-shimmer" pathLength="100" d="M8 14C96 4 238 2 372 11" stroke="url(#taglineArcGlowGrad)" stroke-width="2.6" stroke-linecap="round"/>
             </svg>
           </p>
           <p class="hero-description">
@@ -477,7 +489,7 @@
               </span>
               <div class="meta-text">
                 <span class="meta-label">Teacher</span>
-                <strong class="meta-value meta-value--strong">Parneet</strong>
+                <strong class="meta-value meta-value--strong">Parneet Kaur</strong>
               </div>
             </li>
 
@@ -487,7 +499,20 @@
               </span>
               <div class="meta-text">
                 <span class="meta-label">Qualification</span>
-                <span class="meta-value">Bachelor of Commerce (B.Com)</span>
+                <span class="meta-value">B.Com</span>
+              </div>
+            </li>
+
+            <li class="about-meta-item">
+              <span class="meta-badge" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a65a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <div class="meta-text">
+                <span class="meta-label">Experience</span>
+                <span class="meta-value">4 Years of Teaching Experience</span>
               </div>
             </li>
           </ul>
@@ -572,6 +597,41 @@
       </div>
     </section>
 
+    <!-- Spoken English Classes Spotlight Section -->
+    <section id="spoken-english" class="spoken-home-section" aria-labelledby="spoken-home-heading">
+      <div class="container">
+        <div class="spoken-home-card" data-reveal>
+          <div class="spoken-home-copy">
+            <span class="spoken-eyebrow">Featured Program</span>
+            <h2 id="spoken-home-heading" class="spoken-home-title">Spoken English Classes</h2>
+            <p class="spoken-home-desc">
+              Build natural fluency and everyday confidence with step-by-step guidance tailored to your pace—from foundational grammar to real-world conversation.
+            </p>
+            <ul class="spoken-pill-list" role="list">
+              <li>Basic to Advanced English Learning</li>
+              <li>Speaking Practice &amp; Conversation Skills</li>
+              <li>Grammar &amp; Vocabulary Building</li>
+              <li>Pronunciation &amp; Fluency Improvement</li>
+              <li>Confidence for Everyday Communication</li>
+              <li>Personal Attention &amp; Interactive Learning</li>
+              <li>Online &amp; Offline Classes Available</li>
+            </ul>
+          </div>
+          <div class="spoken-home-actions">
+            <a href="about.html#spoken-english" class="btn btn-primary">
+              <span>Explore Spoken English</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-secondary">
+              <span>Enquire Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- What Parents & Students Say Auto-Slider Section -->
     <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
       <div class="container">
@@ -597,11 +657,14 @@
                 </svg>
               </span>
               <blockquote class="testimonial-quote">
-                <p>Parneet ma’am explains every concept patiently from scratch. My daughter feels much more confident in Maths and Science now.</p>
+                <p>Prabhkirat Singh has had a good learning experience with Learn with Parneet. The lessons are explained in an easy-to-understand manner, and the teaching environment is comfortable and encouraging. We appreciate Parneet Kaur's commitment to helping students learn and improve.</p>
               </blockquote>
               <div class="testimonial-footer">
                 <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Gurpreet Kaur &bull; Parent (Class 8, Patiala)</p>
+                <p class="testimonial-source">
+                  <strong>Kuljit Kaur</strong>
+                  <span>Parent of Prabhkirat Singh</span>
+                </p>
               </div>
             </li>
 
@@ -612,11 +675,14 @@
                 </svg>
               </span>
               <blockquote class="testimonial-quote">
-                <p>Accountancy used to feel tough, but regular practice sheets and step-by-step doubt sessions made Class 12 Commerce my strongest subject.</p>
+                <p>We are satisfied with Gurleen's tuition experience at Learn with Parneet. The teaching style is simple, effective, and easy to understand. Parneet Kaur is patient and encourages students to learn with confidence. We appreciate her efforts and dedication.</p>
               </blockquote>
               <div class="testimonial-footer">
                 <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Harmanpreet Singh &bull; Class 12 Commerce</p>
+                <p class="testimonial-source">
+                  <strong>Pushpal Kaur</strong>
+                  <span>Parent of Gurleen</span>
+                </p>
               </div>
             </li>
 
@@ -627,11 +693,14 @@
                 </svg>
               </span>
               <blockquote class="testimonial-quote">
-                <p>Living abroad, we wanted a teacher with strong fundamentals. The live online classes fit our schedule seamlessly and keep our child engaged.</p>
+                <p>Husanmeet Kaur has had a positive experience with Learn with Parneet. The lessons are explained clearly, and the supportive teaching style makes learning comfortable and enjoyable. We appreciate Parneet Kaur’s dedication, patience, and sincere efforts in helping her students learn.</p>
               </blockquote>
               <div class="testimonial-footer">
                 <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Navdeep Gill &bull; Parent (Class 6, Online)</p>
+                <p class="testimonial-source">
+                  <strong>Gagandeep Kaur</strong>
+                  <span>Parent of Husanmeet Kaur</span>
+                </p>
               </div>
             </li>
 
@@ -642,41 +711,14 @@
                 </svg>
               </span>
               <blockquote class="testimonial-quote">
-                <p>Small-batch attention makes all the difference—I never hesitate to ask questions again, and weekly tests keep my board prep on track.</p>
+                <p>I had a great learning experience with Learn with Parneet. The Spoken English classes helped me practise English in a comfortable and supportive environment. Parneet Kaur explains things clearly and encourages me to improve my speaking skills and confidence. I am grateful for her guidance and support.</p>
               </blockquote>
               <div class="testimonial-footer">
                 <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Mehakpreet Kaur &bull; Class 10 Student</p>
-              </div>
-            </li>
-
-            <li class="testimonial-card">
-              <span class="testimonial-quote-mark" aria-hidden="true">
-                <svg width="26" height="20" viewBox="0 0 32 24" fill="currentColor">
-                  <path d="M4.2 19.8c0-4.6 2-9 6.6-12.6l2.4 2.5c-2.2 1.8-3.6 3.7-4 5.7h3.6v5.8H4.2v-1.4Zm15.4 0c0-4.6 2-9 6.6-12.6l2.4 2.5c-2.2 1.8-3.6 3.7-4 5.7h3.6v5.8h-8.6v-1.4Z"/>
-                </svg>
-              </span>
-              <blockquote class="testimonial-quote">
-                <p>Clear Business Studies notes and personal feedback after every test built a rock-solid base in Class 11 Commerce.</p>
-              </blockquote>
-              <div class="testimonial-footer">
-                <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Arjun Verma &bull; Class 11 Commerce (Online)</p>
-              </div>
-            </li>
-
-            <li class="testimonial-card">
-              <span class="testimonial-quote-mark" aria-hidden="true">
-                <svg width="26" height="20" viewBox="0 0 32 24" fill="currentColor">
-                  <path d="M4.2 19.8c0-4.6 2-9 6.6-12.6l2.4 2.5c-2.2 1.8-3.6 3.7-4 5.7h3.6v5.8H4.2v-1.4Zm15.4 0c0-4.6 2-9 6.6-12.6l2.4 2.5c-2.2 1.8-3.6 3.7-4 5.7h3.6v5.8h-8.6v-1.4Z"/>
-                </svg>
-              </span>
-              <blockquote class="testimonial-quote">
-                <p>We appreciate the regular progress updates and calm teaching style. Our son genuinely enjoys attending his tuition classes now.</p>
-              </blockquote>
-              <div class="testimonial-footer">
-                <span class="testimonial-glow-bar" aria-hidden="true"></span>
-                <p class="testimonial-source">Simranjit Singh &bull; Parent (Class 5, Patiala)</p>
+                <p class="testimonial-source">
+                  <strong>Jaskaran Singh</strong>
+                  <span>Spoken English Student</span>
+                </p>
               </div>
             </li>
           </ul>

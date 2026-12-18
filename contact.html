@@ -223,7 +223,26 @@
           </nav>
           <span class="sub-hero-rule" aria-hidden="true"></span>
           <h1 id="contact-page-heading" class="sub-hero-title">Let’s get in touch.</h1>
-          <p class="sub-hero-tagline">Your learning journey starts here.</p>
+          <p class="sub-hero-tagline">
+            <span>Your learning journey starts here.</span>
+            <svg class="hero-tagline-arc" viewBox="0 0 380 18" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="contactArcGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c97b49" stop-opacity="0.1"/>
+                  <stop offset="30%" stop-color="#c97b49" stop-opacity="0.72"/>
+                  <stop offset="70%" stop-color="#d7956a" stop-opacity="0.62"/>
+                  <stop offset="100%" stop-color="#c97b49" stop-opacity="0.1"/>
+                </linearGradient>
+                <linearGradient id="contactArcGlowGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f2b285"/>
+                  <stop offset="50%" stop-color="#ffe5cc"/>
+                  <stop offset="100%" stop-color="#d8824c"/>
+                </linearGradient>
+              </defs>
+              <path d="M8 14C96 4 238 2 372 11" stroke="url(#contactArcGrad)" stroke-width="2" stroke-linecap="round"/>
+              <path class="tagline-arc-shimmer" pathLength="100" d="M8 14C96 4 238 2 372 11" stroke="url(#contactArcGlowGrad)" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </p>
           <p class="sub-hero-desc">
             Have questions about classes or admissions? We would love to hear from you.
           </p>
@@ -377,6 +396,7 @@
                     <option value="Classes 9th &amp; 10th – All Subjects">Classes 9th &amp; 10th – All Subjects</option>
                     <option value="Class 11th – Commerce">Class 11th – Commerce</option>
                     <option value="Class 12th – Commerce">Class 12th – Commerce</option>
+                    <option value="Spoken English Classes (Basic to Advanced)">Spoken English Classes (Basic to Advanced)</option>
                   </select>
                 </div>
                 <p id="student-class-error" class="field-error" hidden></p>

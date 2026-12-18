@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>About Us | Learn with Parneet — Parneet Kaur, Educator &amp; Founder</title>
-  <meta name="description" content="Meet Parneet Kaur (B.Com), educator and founder of Learn with Parneet in Patiala, Punjab. Discover our personal, concept-based teaching approach for Classes 1st–10th and 11th–12th Commerce.">
+  <meta name="description" content="Meet Parneet Kaur (B.Com, 4 Years of Teaching Experience), founder of Learn with Parneet in Patiala, Punjab. Classes 1st–10th, 11th–12th Commerce, and Spoken English Classes online and offline.">
   <meta name="keywords" content="About Learn with Parneet, Parneet Kaur B.Com tutor Patiala, online tuition teacher India, Commerce tutor Classes 11 12, concept based tuition">
   <meta name="author" content="Parneet Kaur">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -50,6 +50,15 @@
           "name": "Parneet Kaur",
           "alternateName": "Parneet",
           "jobTitle": "Educator & Founder, Learn with Parneet",
+          "description": "Founder and educator at Learn with Parneet with 4 years of teaching experience helping students excel across Classes 1st to 10th, 11th & 12th Commerce, and Spoken English.",
+          "knowsAbout": [
+            "Mathematics",
+            "Science",
+            "Accountancy",
+            "Business Studies",
+            "Economics",
+            "Spoken English"
+          ],
           "hasCredential": {
             "@type": "EducationalOccupationalCredential",
             "credentialCategory": "degree",
@@ -229,7 +238,26 @@
           </nav>
           <span class="sub-hero-rule" aria-hidden="true"></span>
           <h1 id="about-page-heading" class="sub-hero-title">Learning made simple.</h1>
-          <p class="sub-hero-tagline">Guidance that makes a difference.</p>
+          <p class="sub-hero-tagline">
+            <span>Guidance that makes a difference.</span>
+            <svg class="hero-tagline-arc" viewBox="0 0 380 18" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="aboutArcGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c97b49" stop-opacity="0.1"/>
+                  <stop offset="30%" stop-color="#c97b49" stop-opacity="0.72"/>
+                  <stop offset="70%" stop-color="#d7956a" stop-opacity="0.62"/>
+                  <stop offset="100%" stop-color="#c97b49" stop-opacity="0.1"/>
+                </linearGradient>
+                <linearGradient id="aboutArcGlowGrad" x1="0" y1="9" x2="380" y2="9" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f2b285"/>
+                  <stop offset="50%" stop-color="#ffe5cc"/>
+                  <stop offset="100%" stop-color="#d8824c"/>
+                </linearGradient>
+              </defs>
+              <path d="M8 14C96 4 238 2 372 11" stroke="url(#aboutArcGrad)" stroke-width="2" stroke-linecap="round"/>
+              <path class="tagline-arc-shimmer" pathLength="100" d="M8 14C96 4 238 2 372 11" stroke="url(#aboutArcGlowGrad)" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </p>
           <p class="sub-hero-desc">
             Personal attention, clear concepts and a student-focused approach.
           </p>
@@ -237,34 +265,71 @@
       </div>
     </section>
 
-    <!-- Meet Parneet Section -->
+    <!-- Teacher Profile Section -->
     <section class="meet-section" aria-labelledby="meet-heading">
       <div class="container">
         <div class="sub-section-head" data-reveal>
-          <h2 id="meet-heading" class="sub-section-title">Meet Parneet</h2>
+          <h2 id="meet-heading" class="sub-section-title">Teacher Profile</h2>
           <span class="about-rule" aria-hidden="true"></span>
         </div>
 
         <div class="meet-grid">
-          <div class="teacher-photo-card" data-reveal>
-            <img src="images/teacher-placeholder.svg" alt="Teacher photograph placeholder for Parneet Kaur" width="110" height="110" loading="lazy">
-            <p class="teacher-photo-caption">Teacher photograph</p>
-          </div>
+          <figure class="teacher-photo-frame" data-reveal>
+            <picture>
+              <source
+                type="image/webp"
+                srcset="images/teacher-mentoring-600.webp 600w, images/teacher-mentoring-1000.webp 1000w"
+                sizes="(max-width: 759px) 92vw, 380px"
+              >
+              <img
+                src="images/teacher-mentoring.jpg"
+                alt="One-on-one study guidance and mentoring at a sunlit desk with textbook and notebook"
+                width="1000"
+                height="667"
+                loading="lazy"
+              >
+            </picture>
+          </figure>
 
           <div class="meet-details" data-reveal style="--reveal-delay: 80ms;">
+            <span class="profile-role-badge">Educator &amp; Founder</span>
             <h3 class="meet-subtitle">A personal approach to education</h3>
             <p class="meet-copy">
               Learn with Parneet is a tuition and educational platform based in Patiala, Punjab. Our aim is to make learning simple, effective and enjoyable through proper guidance and individual attention.
             </p>
-            <div class="meet-divider" aria-hidden="true"></div>
-            <ul class="meet-meta" role="list">
-              <li class="meet-meta-item">
-                <span class="meet-meta-label">Teacher:</span>
-                <strong class="meet-meta-value">Parneet Kaur</strong>
+
+            <ul class="teacher-profile-cards" role="list">
+              <li class="profile-stat-card">
+                <span class="profile-stat-icon" aria-hidden="true">
+                  <img src="images/icon-teacher.svg" alt="" width="24" height="24" loading="lazy">
+                </span>
+                <div>
+                  <span class="profile-stat-label">Name</span>
+                  <strong class="profile-stat-value">Parneet Kaur</strong>
+                </div>
               </li>
-              <li class="meet-meta-item">
-                <span class="meet-meta-label">Qualification:</span>
-                <strong class="meet-meta-value">Bachelor of Commerce (B.Com)</strong>
+
+              <li class="profile-stat-card">
+                <span class="profile-stat-icon" aria-hidden="true">
+                  <img src="images/icon-qualification.svg" alt="" width="24" height="24" loading="lazy">
+                </span>
+                <div>
+                  <span class="profile-stat-label">Qualification</span>
+                  <strong class="profile-stat-value">B.Com</strong>
+                </div>
+              </li>
+
+              <li class="profile-stat-card">
+                <span class="profile-stat-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a65a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="profile-stat-label">Experience</span>
+                  <strong class="profile-stat-value">4 Years of Teaching Experience</strong>
+                </div>
               </li>
             </ul>
           </div>
@@ -316,6 +381,68 @@
       </div>
     </section>
 
+    <!-- Dedicated Spoken English Classes Section -->
+    <section id="spoken-english" class="spoken-section" aria-labelledby="spoken-english-heading">
+      <div class="container">
+        <div class="spoken-panel" data-reveal>
+          <div class="spoken-intro">
+            <span class="spoken-eyebrow">Communication &amp; Fluency</span>
+            <h2 id="spoken-english-heading" class="sub-section-title">Spoken English Classes</h2>
+            <span class="about-rule" aria-hidden="true"></span>
+            <p class="spoken-copy">
+              Whether you are building everyday conversation basics or polishing fluency for academics and interviews, our guided sessions provide a warm, judgment-free space to speak with confidence.
+            </p>
+            <div class="spoken-meta-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M2 12h20M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+              </svg>
+              <span>Online and Offline Classes Available</span>
+            </div>
+            <div class="spoken-cta-wrap">
+              <a href="contact.html" class="btn btn-primary">
+                <span>Join Spoken English Classes</span>
+                <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <ul class="spoken-features-grid" role="list">
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Basic to Advanced English Learning</span>
+            </li>
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Speaking Practice &amp; Conversation Skills</span>
+            </li>
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Grammar &amp; Vocabulary Building</span>
+            </li>
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Pronunciation &amp; Fluency Improvement</span>
+            </li>
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Confidence Building for Everyday English Communication</span>
+            </li>
+            <li class="spoken-feature-item">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Personal Attention &amp; Interactive Learning</span>
+            </li>
+            <li class="spoken-feature-item spoken-feature-item--full">
+              <span class="spoken-check" aria-hidden="true">✓</span>
+              <span>Online and Offline Classes Available</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- Learning for every stage Section -->
     <section class="stages-section" aria-labelledby="stages-heading">
       <div class="container">
@@ -346,6 +473,19 @@
                 <span class="stage-text">
                   <strong>Classes 11th &amp; 12th</strong>
                   <span>Commerce</span>
+                </span>
+              </a>
+
+              <a href="#spoken-english" class="stage-pill-card">
+                <span class="stage-icon" aria-hidden="true">
+                  <svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#0e3d34" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 12h28a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4H22l-8 6v-6h-4a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z"/>
+                    <path d="M16 22h16M16 27h10"/>
+                  </svg>
+                </span>
+                <span class="stage-text">
+                  <strong>Spoken English</strong>
+                  <span>Basic to Advanced</span>
                 </span>
               </a>
             </div>
