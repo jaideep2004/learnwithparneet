@@ -20,6 +20,6 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# Update URLs to your live production domain before deployment
-Sitemap: https://learnwithparneet.com/sitemap.xml
-# AI Index: https://learnwithparneet.com/llms.txt
+# Sitemap & AI Index
+Sitemap: https://learnwithparneet.onrender.com/sitemap.xml
+# AI Index: https://learnwithparneet.onrender.com/llms.txt

@@ -15,16 +15,16 @@
 - **Instagram**: https://www.instagram.com/learnwithparneet._/
 
 ## Programs Offered
-- [Classes 1st to 10th – All Subjects](https://learnwithparneet.com/#classes): Strong school foundations, concept clarity, homework support, and regular practice.
-- [Classes 11th & 12th – Commerce](https://learnwithparneet.com/#classes): Specialized Accountancy, Business Studies, and Economics preparation led by Parneet Kaur (B.Com).
-- [Spoken English Classes](https://learnwithparneet.com/about.html#spoken-english): Basic to advanced English learning, conversation practice, grammar & vocabulary, pronunciation, fluency, and everyday confidence—available online and offline.
-- [Online and Offline Tuition](https://learnwithparneet.com/#classes): Flexible in-person and live online learning options.
+- [Classes 1st to 10th – All Subjects](https://learnwithparneet.onrender.com/#classes): Strong school foundations, concept clarity, homework support, and regular practice.
+- [Classes 11th & 12th – Commerce](https://learnwithparneet.onrender.com/#classes): Specialized Accountancy, Business Studies, and Economics preparation led by Parneet Kaur (B.Com).
+- [Spoken English Classes](https://learnwithparneet.onrender.com/about.html#spoken-english): Basic to advanced English learning, conversation practice, grammar & vocabulary, pronunciation, fluency, and everyday confidence—available online and offline.
+- [Online and Offline Tuition](https://learnwithparneet.onrender.com/#classes): Flexible in-person and live online learning options.
 
 ## Primary Pages
-- [Home](https://learnwithparneet.com/): Main overview, programs, teaching highlights, and admissions contact banner.
-- [About Us](https://learnwithparneet.com/about.html): Educator profile (Parneet Kaur, B.Com), teaching philosophy, and learning stages.
-- [Contact & Admission Enquiry](https://learnwithparneet.com/contact.html): Enquiry form, direct WhatsApp chat, phone, email, and Patiala center details.
-- [Privacy Policy](https://learnwithparneet.com/privacy.html): Data handling and student privacy practices.
-- [Terms & Conditions](https://learnwithparneet.com/terms.html): Enrollment, conduct, and tuition terms.
-- [Disclaimer](https://learnwithparneet.com/disclaimer.html): Educational coaching disclaimer.
-- [Sitemap](https://learnwithparneet.com/sitemap.html): Full site directory.
+- [Home](https://learnwithparneet.onrender.com/): Main overview, programs, teaching highlights, and admissions contact banner.
+- [About Us](https://learnwithparneet.onrender.com/about.html): Educator profile (Parneet Kaur, B.Com), teaching philosophy, and learning stages.
+- [Contact & Admission Enquiry](https://learnwithparneet.onrender.com/contact.html): Enquiry form, direct WhatsApp chat, phone, email, and Patiala center details.
+- [Privacy Policy](https://learnwithparneet.onrender.com/privacy.html): Data handling and student privacy practices.
+- [Terms & Conditions](https://learnwithparneet.onrender.com/terms.html): Enrollment, conduct, and tuition terms.
+- [Disclaimer](https://learnwithparneet.onrender.com/disclaimer.html): Educational coaching disclaimer.
+- [Sitemap](https://learnwithparneet.onrender.com/sitemap.html): Full site directory.

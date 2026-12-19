@@ -21,4 +21,4 @@ Learn with Parneet is an educational and tuition platform founded and led by **P
 - **Email**: parneetvandal716@gmail.com
 - **City / Region**: Patiala, Punjab, India
 - **Instagram**: @learnwithparneet._ (`https://www.instagram.com/learnwithparneet._/`)
-- **Admission Enquiry Form**: https://learnwithparneet.com/contact.html
+- **Admission Enquiry Form**: https://learnwithparneet.onrender.com/contact.html
